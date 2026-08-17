@@ -1,0 +1,5 @@
+node_modules/
+*.log
+*.err
+state.json
+cloudflared-windows-amd64.exe
